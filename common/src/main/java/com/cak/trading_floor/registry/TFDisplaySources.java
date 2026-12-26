@@ -9,7 +9,7 @@ import com.tterrag.registrate.util.entry.RegistryEntry;
 
 import java.util.function.Supplier;
 
-import static com.simibubi.create.Create.REGISTRATE;
+import static com.cak.trading_floor.registry.TFRegistry.REGISTRATE;
 
 public class TFDisplaySources {
 
