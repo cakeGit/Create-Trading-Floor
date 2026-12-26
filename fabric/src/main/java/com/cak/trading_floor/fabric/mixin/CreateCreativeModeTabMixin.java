@@ -1,6 +1,6 @@
 package com.cak.trading_floor.fabric.mixin;
 
-import com.cak.trading_floor.registry.TFTabInsertions;
+import com.cak.trading_floor.foundation.fabric.TFTabInsertions;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
